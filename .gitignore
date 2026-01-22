@@ -1,0 +1,6 @@
+/.venv
+/SERVER_SPEC.md
+/__pycache__
+/api.md
+/api.yaml
+/uv.lock
